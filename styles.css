@@ -1,0 +1,26 @@
+.texto-menor{
+    font-size: 13px;
+}
+
+.divs-facilidades{
+    width: 325px;
+}
+
+.btn-primary{
+    background-color: #9353ff;
+    border: none;
+}
+
+.icones{
+    color: #daff01 ;
+}
+
+.posicao{
+    top: 40%;
+}
+
+@media(max-width: 767px){
+    .posicao{
+        top:60%;
+    }
+}
